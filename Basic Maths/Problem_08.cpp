@@ -36,11 +36,11 @@ class solution{
 };
 int main()
 {
-    solution object;
+    solution obj;
     int num;
     cout << "Enter a number: ";
     cin >> num;
-    if(object.armstrong(num))
+    if(obj.armstrong(num))
         cout << num << " is an armstrong number" << endl;
     else
         cout << num << " is not an armstrong number" << endl;
