@@ -5,6 +5,7 @@ using namespace std;
 
 class solution{
     public:
+    //Function to find the sum of digits raised to the power of number of digits.
     int cubesum(int n){
         int rem;
         int temp = n;
@@ -19,10 +20,11 @@ class solution{
         {
             rem = temp % 10;
             temp = temp/10;
-            cubesum = cubesum + round(pow(rem, digit));
+            cubesum = cubesum + round(pow(rem, digit)); //using round() to avoid any precision error and round off to nearest integer
         }
         return cubesum;
     }
+    //Function to compare the return value of above function with the number input.
     bool armstrong(int n){
         int sum;
         sum = cubesum(n);
