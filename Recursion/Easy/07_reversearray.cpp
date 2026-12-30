@@ -5,7 +5,7 @@ using namespace std;
 class solution{
     public:
         vector <int> reversearray(vector<int> &v, int n, int i){
-            if(i > n/2)
+            if(i >= n-1)
                 return v;
             swap(v[i], v[n-1]);
             return reversearray(v, n-1, i+1);
